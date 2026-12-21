@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10121b" />
+    <meta name="description" content="Remove image backgrounds in your browser for free." />
+    <title>ClearCut, Free Background Remover</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <a class="brand" href="#"><span class="brand-mark">✦</span> clearcut</a>
+        <span class="top-note">Free background remover</span>
+      </header>
+      <main class="page">
+        <section class="intro">
+          <div class="eyebrow"><span></span> INSTANT IMAGE CLEANUP</div>
+          <h1>Remove backgrounds.<br /><span>Keep the good stuff.</span></h1>
+          <p>Make your images transparent in seconds. No design skills or account required.</p>
+        </section>
+        <section class="workspace" aria-label="Background removal workspace">
+          <div class="upload-area" id="drop-zone">
+            <div class="upload-icon">↑</div>
+            <h2>Drop an image here</h2>
+            <p>or choose a file from your device</p>
+            <label class="choose-button" for="file-input">Choose an image</label>
+            <input id="file-input" type="file" accept="image/png,image/jpeg,image/webp" />
+            <small>PNG, JPG or WEBP, up to 15 MB</small>
+          </div>
+          <div class="editor hidden" id="editor">
+            <div class="preview-grid">
+              <div class="preview-card"><div class="preview-heading">Original</div><div class="image-frame"><img id="original-image" alt="Original upload" /></div></div>
+              <div class="preview-card"><div class="preview-heading">Background removed</div><div class="image-frame checker"><img id="result-image" alt="Image with background removed" /></div></div>
+            </div>
+            <div class="actions">
+              <button class="secondary-button" id="reset-button">Choose another</button>
+              <button class="primary-button" id="download-button" disabled>↓ Download PNG</button>
+            </div>
+          </div>
+          <div class="progress hidden" id="progress" aria-live="polite">
+            <div class="spinner"></div><strong id="progress-title">Removing background...</strong>
+            <span id="progress-message">This can take a little while on the first image.</span>
+          </div>
+          <div class="error hidden" id="error" role="alert"></div>
+        </section>
+        <section class="features">
+          <div><span>01</span><strong>Simple upload</strong><p>Choose an image or drag it into the workspace.</p></div>
+          <div><span>02</span><strong>Automatic cutout</strong><p>AI detects the subject and removes the background.</p></div>
+          <div><span>03</span><strong>Ready to use</strong><p>Download a transparent PNG for your next project.</p></div>
+        </section>
+        <p class="privacy">Your image is processed in your browser. It is not uploaded to a server.</p>
+      </main>
+      <footer>© 2026 ClearCut · Made for creators</footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
