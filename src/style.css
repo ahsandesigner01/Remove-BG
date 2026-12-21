@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root{font-family:"DM Sans",sans-serif;color:#f5f5fa;background:#10121b;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+body{margin:0;min-width:320px;background:radial-gradient(ellipse at 50% 0%,#25223d 0%,#10121b 48%);min-height:100vh}
+.topbar{height:76px;border-bottom:1px solid #ffffff12;display:flex;align-items:center;justify-content:space-between;padding:0 max(6vw,24px)}
+.brand{font:800 22px Manrope,sans-serif;color:#fff;text-decoration:none;letter-spacing:-1px}
+.brand-mark{display:inline-grid;place-items:center;width:29px;height:29px;margin-right:7px;border-radius:9px;background:#a78bfa;color:#171321;font-size:18px}
+.top-note{color:#a5a3b4;font-size:13px}
+.page{width:min(100% - 40px,960px);margin:0 auto}
+.intro{text-align:center;padding:76px 0 38px}
+.eyebrow{font-size:11px;letter-spacing:2px;font-weight:700;color:#c4b5fd}
+.eyebrow span{display:inline-block;width:7px;height:7px;border-radius:50%;background:#a78bfa;margin:0 8px 1px 0}
+h1{font:800 clamp(38px,6vw,62px)/1.08 Manrope,sans-serif;letter-spacing:-3px;margin:18px 0}
+h1 span{color:#a78bfa}
+.intro>p{color:#aaa9b8;font-size:16px;line-height:1.6;margin:0}
+.workspace{min-height:300px;background:#191b28;border:1px solid #ffffff18;border-radius:22px;padding:22px;box-shadow:0 24px 80px #0004}
+.upload-area{min-height:290px;border:1.5px dashed #55516d;border-radius:15px;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:.2s}
+.upload-area.dragging{border-color:#b5a1ff;background:#a78bfa12}
+.upload-icon{width:48px;height:48px;border-radius:15px;background:#a78bfa20;color:#c4b5fd;display:grid;place-items:center;font-size:28px}
+h2{font:700 20px Manrope,sans-serif;margin:16px 0 5px}
+.upload-area p{color:#aaa9b8;margin:0 0 20px;font-size:14px}
+#file-input{display:none}
+.choose-button,.primary-button{border:0;border-radius:10px;background:#a78bfa;color:#171321;font-weight:700;padding:13px 21px;cursor:pointer;font:700 14px "DM Sans",sans-serif}
+.choose-button:hover,.primary-button:hover{background:#c4b5fd}
+.upload-area small{color:#77778b;margin-top:15px;font-size:11px}
+.hidden{display:none!important}
+.editor{padding:8px}
+.preview-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.preview-heading{font-size:12px;color:#b7b5c5;margin:0 0 10px}
+.image-frame{height:300px;border-radius:12px;background:#11131c;display:grid;place-items:center;overflow:hidden}
+.image-frame img{max-width:100%;max-height:100%;object-fit:contain}
+.checker{background-color:#f4f4f5;background-image:linear-gradient(45deg,#d7d7dc 25%,transparent 25%),linear-gradient(-45deg,#d7d7dc 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#d7d7dc 75%),linear-gradient(-45deg,transparent 75%,#d7d7dc 75%);background-size:20px 20px;background-position:0 0,0 10px,10px -10px,-10px 0}
+.actions{display:flex;justify-content:flex-end;gap:10px;margin-top:18px}
+.secondary-button{background:#292b3b;border:1px solid #ffffff20;color:#eee;border-radius:10px;padding:12px 17px;font-weight:600;cursor:pointer}
+.primary-button:disabled{opacity:.5;cursor:not-allowed}
+.progress{min-height:280px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center}
+.progress strong{font:700 18px Manrope}
+.progress span{font-size:13px;color:#aaa9b8}
+.spinner{width:34px;height:34px;border:3px solid #ffffff25;border-top-color:#b5a1ff;border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.error{margin:12px 4px 0;padding:12px 14px;background:#4a2029;color:#ffc4cc;border-radius:9px;font-size:13px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding:44px 8px 24px}
+.features div>span{display:block;color:#a78bfa;font-size:11px;font-weight:700;margin-bottom:13px}
+.features strong{font:700 15px Manrope}
+.features p{font-size:12px;line-height:1.6;color:#9291a2;margin:7px 0}
+.privacy{text-align:center;color:#77778b;font-size:11px;padding:8px 0 38px}
+footer{text-align:center;border-top:1px solid #ffffff12;padding:23px;color:#77778b;font-size:11px}
+@media(max-width:650px){.intro{padding:55px 0 30px}h1{letter-spacing:-2px}.workspace{padding:12px}.preview-grid{grid-template-columns:1fr}.image-frame{height:230px}.features{grid-template-columns:1fr;gap:15px;padding-top:30px}.features div{display:grid;grid-template-columns:34px 1fr;column-gap:8px}.features div>span{grid-row:span 2}.features p{margin-top:4px}.top-note{font-size:11px}}
